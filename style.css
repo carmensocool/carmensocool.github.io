@@ -1,16 +1,16 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lexend:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Sniglet:wght@400;800&display=swap');
 /* 1. The fonts: Google Fonts → pick a heading font AND a body font → "Get embed code" → @import.
       Paste its @import line above (it must stay the FIRST line of the file),
       then put each font's name in --heading-font and --body-font below. */
 
 /* 2. Your palette: replace these with your Adobe Color hex codes. */
 :root {
-    --background: #0b0c8f;   /* the page */
-    --text:       #ffffff;   /* writing */
-    --accent:     #f6d34c;   /* headings, links, etc. */
+    --background: #43365e;   /* the page */
+    --text:       #f2d9ff;   /* writing */
+    --accent:     #9777a8;   /* headings, links, etc. */
 
-    --heading-font: "Bebas Neue", sans-serif;  /* REPLACE: your heading font, from Google Fonts */
-    --body-font:    "Lexend", sans-serif;      /* your body font, from Google Fonts */
+    --heading-font: "Chewy", system-ui;  /* REPLACE: your heading font, from Google Fonts */
+    --body-font:    "Sniglet", system-ui;      /* your body font, from Google Fonts */
 }
 
 /* 3. Below here, use the names: no hex codes, no font names. */
